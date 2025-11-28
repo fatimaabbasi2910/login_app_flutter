@@ -1,16 +1,44 @@
-# flutter_login_app
+1️⃣ Week 1 – Login App (README.md)
+# Week 1: Basic Flutter Login App
 
-A new Flutter project.
+## Overview
+This project introduces basic Flutter development and UI building.  
+It includes a login screen, basic form validation, and navigation to a home screen.
 
-## Getting Started
+## Features
+- Login screen with:
+  - Email TextFormField (validates proper email format)
+  - Password TextFormField (cannot be empty)
+  - "Forgot Password?" text
+  - Login button
+- Home screen displayed after successful login
+- Navigation using `Navigator.push()`
 
-This project is a starting point for a Flutter application.
+## Installation & Setup
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/your-username/week1-login-app.git
 
-A few resources to get you started if this is your first Flutter project:
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Open the project in VS Code or Android Studio.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Get dependencies:
+
+flutter pub get
+
+
+Run the app:
+
+flutter run
+
+Usage
+
+Enter a valid email and password.
+
+Press Login to navigate to the Home Screen.
+
+Validation prevents invalid input.
+
+Notes
+
+Focus is on learning Flutter widgets, layout, and navigation.
